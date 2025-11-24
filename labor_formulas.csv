@@ -1,0 +1,22 @@
+Task,Formula,Description,Unit,Category
+Haul Away Services,0,Haul away and disposal services (calculated based on demolition need),Dollars,Removal and Haul Away
+Cabinet Removal,linear_feet * 10,Cost to remove existing cabinets per linear foot (normal demo),Dollars,Removal and Haul Away
+Countertop Removal - Laminate/Solid Surface,linear_feet * 4.5,Removal of laminate or solid surface countertops per linear foot,Dollars,Removal and Haul Away
+Countertop Removal - Granite/Quartz/Tile,linear_feet * 7.5,"Removal of Granite, quartz or tile countertops per linear foot",Dollars,Removal and Haul Away
+Backsplash Removal,linear_feet * 3.25,Removal of tile laminate or glass backsplash per linear foot,Dollars,Removal and Haul Away
+Appliance Haul Away,quantity * 25,Haul away and dispose of or relocate appliances to a different area during installation,Dollars,Removal and Haul Away
+Cabinet Installation,linear_feet * 45,Installation cost for all cabinets (base and wall combined) per linear foot,Dollars,Installation
+Install Top Molding/Crown,linear_feet * 6,Install top molding (or crown) - total linear feet of all layers combined,Dollars,Installation
+Install Bottom Molding/Light Rail,linear_feet * 5,Install bottom molding (or light rail) per linear foot,Dollars,Installation
+Install Other Molding,linear_feet * 3.5,"Install other molding (shoe, corner, 1/4 round, etc.) per linear foot",Dollars,Installation
+Countertop Installation,square_feet * 75,Cost to install countertops per square foot,Dollars,Installation
+Sink Installation,150,Base cost for sink installation (single sink),Dollars,Installation
+Dishwasher Installation,175,Cost to install dishwasher,Dollars,Installation
+Garbage Disposal Installation,100,Cost to install garbage disposal,Dollars,Installation
+Plumbing Hookup,fixtures * 125,Cost per plumbing fixture,Dollars,Installation
+Electrical Outlet,outlets * 50,Cost per electrical outlet,Dollars,Installation
+Lighting Installation,fixtures * 100,Cost per lighting fixture,Dollars,Installation
+Backsplash Installation,square_feet * 38,Cost to install backsplash per square foot,Dollars,Installation
+Paint Prep,linear_feet * 25,Cost for paint preparation per linear foot,Dollars,Installation
+Cleanup,linear_feet * 13,Cleanup cost per linear foot,Dollars,Installation
+

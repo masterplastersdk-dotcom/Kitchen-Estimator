@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Labor Estimator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kitchen Labor Estimator</h1>
+            <p class="subtitle">Simple labor cost estimation for small kitchen projects</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2>Project Details</h2>
+                <div class="form-group">
+                    <label for="csv-file">Load Formulas CSV:</label>
+                    <input type="file" id="csv-file" accept=".csv">
+                    <button id="load-default" class="btn-secondary">Use Default Formulas</button>
+                </div>
+
+                <div id="task-inputs" class="task-inputs">
+                    <!-- Task inputs will be dynamically generated here -->
+                </div>
+                
+                <div id="pre-inspection-section" class="pre-inspection-section" style="margin-top: 20px; padding: 15px; background: white; border-radius: 6px; border-left: 4px solid #667eea;">
+                    <label style="display: flex; align-items: center; cursor: pointer; font-weight: 600;">
+                        <input type="checkbox" 
+                               id="pre-inspection-fee" 
+                               checked
+                               style="margin-right: 8px; width: auto; cursor: pointer;">
+                        <span>Include Pre-Inspection Fee ($299)</span>
+                    </label>
+                    <div class="description" style="margin-top: 5px; margin-left: 28px; font-size: 0.9em; color: #666;">
+                        Pre-inspection fee for project assessment
+                    </div>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <h2>Estimate Results</h2>
+                <div id="task-results" class="task-results">
+                    <p class="placeholder">Enter project details and click "Calculate Estimate"</p>
+                </div>
+                <div class="total-section">
+                    <div class="total-box">
+                        <h3>Total Labor Cost</h3>
+                        <div id="total-cost" class="total-value">$0.00</div>
+                    </div>
+                </div>
+                <button id="calculate-btn" class="btn-primary">Calculate Estimate</button>
+                <button id="reset-btn" class="btn-secondary">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="estimator.js"></script>
+</body>
+</html>
+
